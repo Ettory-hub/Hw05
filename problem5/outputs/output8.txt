@@ -1,0 +1,2 @@
+Minimum tour cost: 33
+Tour: 0 -> 1 -> 2 -> 3 -> 0

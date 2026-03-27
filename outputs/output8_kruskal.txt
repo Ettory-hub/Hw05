@@ -1,0 +1,10 @@
+Algorithm: kruskal
+Total weight: 127
+Edges in MST:
+3 5 11
+1 6 11
+0 4 13
+1 7 15
+0 1 25
+1 2 26
+0 3 26

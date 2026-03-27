@@ -1,0 +1,2 @@
+Minimum number of multiplications: 6000
+Optimal parenthesization: (A1 x A2)

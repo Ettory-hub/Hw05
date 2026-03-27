@@ -1,0 +1,5 @@
+Algorithm: prim
+Total weight: 10
+Edges in MST:
+0 1 8
+1 2 2
